@@ -1,0 +1,275 @@
+import type { JuiceSampleRef } from '../types/acidsense';
+
+export const STUDIO_IMAGES = {
+  heroLab: '/src/assets/images/hero_ph_lab_1798635607362.jpg',
+  fruitCitrus: '/src/assets/images/fruit_citrus_editorial_1798635607429.jpg',
+  fruitBerryTropical: '/src/assets/images/fruit_berry_tropical_1798635606659.jpg',
+  vegRedOrange: '/src/assets/images/veg_red_orange_1798635619783.jpg',
+  vegGreenFresh: '/src/assets/images/veg_green_fresh_1798635606257.jpg',
+  labRack: '/src/assets/images/lab_report_specimen_1798635608975.jpg',
+};
+
+export const JUICE_LIBRARY: JuiceSampleRef[] = [
+  // FRUITS (8)
+  {
+    id: 'lemon',
+    name: 'Lemon',
+    scientificName: 'Citrus limon',
+    category: 'Fruit',
+    refPhMin: 2.0,
+    refPhMax: 2.6,
+    primaryAcid: 'Citric acid',
+    description:
+      'One of the most acidic culinary fruits due to high citric acid concentration (typically 5–6% by volume). Commonly used as a low-pH reference in classroom acid studies.',
+    colorHex: '#EAB308',
+    accentHex: '#FEF08A',
+    groupImage: STUDIO_IMAGES.fruitCitrus,
+    specimenKey: 'lemon',
+  },
+  {
+    id: 'orange',
+    name: 'Orange',
+    scientificName: 'Citrus × sinensis',
+    category: 'Fruit',
+    refPhMin: 3.3,
+    refPhMax: 4.2,
+    primaryAcid: 'Citric & ascorbic acid',
+    description:
+      'A moderately acidic citrus juice where natural sugars balance tart organic acids. Ripeness, cultivar, and pressing method shift readings noticeably.',
+    colorHex: '#EA580C',
+    accentHex: '#FDBA74',
+    groupImage: STUDIO_IMAGES.fruitCitrus,
+    specimenKey: 'orange',
+  },
+  {
+    id: 'apple',
+    name: 'Apple',
+    scientificName: 'Malus domestica',
+    category: 'Fruit',
+    refPhMin: 3.3,
+    refPhMax: 4.0,
+    primaryAcid: 'Malic acid',
+    description:
+      'Fresh apple juice is primarily acidified by malic acid. Tart green varieties usually register lower pH readings than sweeter red cultivars.',
+    colorHex: '#84CC16',
+    accentHex: '#D9F99D',
+    groupImage: STUDIO_IMAGES.fruitBerryTropical,
+    specimenKey: 'apple',
+  },
+  {
+    id: 'grapes',
+    name: 'Grapes',
+    scientificName: 'Vitis vinifera',
+    category: 'Fruit',
+    refPhMin: 3.2,
+    refPhMax: 4.5,
+    primaryAcid: 'Tartaric & malic acid',
+    description:
+      'Contains tartaric acid rarely found in large quantities in other common fruits. Cold-pressed purple and green varieties yield distinct pH profiles.',
+    colorHex: '#6D28D9',
+    accentHex: '#C4B5FD',
+    groupImage: STUDIO_IMAGES.fruitBerryTropical,
+    specimenKey: 'grapes',
+  },
+  {
+    id: 'pineapple',
+    name: 'Pineapple',
+    scientificName: 'Ananas comosus',
+    category: 'Fruit',
+    refPhMin: 3.2,
+    refPhMax: 4.0,
+    primaryAcid: 'Citric & malic acid',
+    description:
+      'Rich in both organic acids and the proteolytic enzyme bromelain. Freshly extracted juice consistently falls within the weakly acidic band.',
+    colorHex: '#D97706',
+    accentHex: '#FDE68A',
+    groupImage: STUDIO_IMAGES.fruitBerryTropical,
+    specimenKey: 'pineapple',
+  },
+  {
+    id: 'watermelon',
+    name: 'Watermelon',
+    scientificName: 'Citrullus lanatus',
+    category: 'Fruit',
+    refPhMin: 5.2,
+    refPhMax: 5.6,
+    primaryAcid: 'Malic acid (trace)',
+    description:
+      'High water content (~92%) and low organic acid concentration make watermelon one of the least acidic commonly consumed fruit juices.',
+    colorHex: '#E11D48',
+    accentHex: '#FDA4AF',
+    groupImage: STUDIO_IMAGES.fruitBerryTropical,
+    specimenKey: 'watermelon',
+  },
+  {
+    id: 'mango',
+    name: 'Mango',
+    scientificName: 'Mangifera indica',
+    category: 'Fruit',
+    refPhMin: 3.4,
+    refPhMax: 4.8,
+    primaryAcid: 'Citric & malic acid',
+    description:
+      'Acid levels decrease steadily during ripening as starches convert to sugars. Green mango juice is strongly acidic, while ripe mango is mildly acidic.',
+    colorHex: '#F59E0B',
+    accentHex: '#FDE68A',
+    groupImage: STUDIO_IMAGES.fruitBerryTropical,
+    specimenKey: 'mango',
+  },
+  {
+    id: 'pomegranate',
+    name: 'Pomegranate',
+    scientificName: 'Punica granatum',
+    category: 'Fruit',
+    refPhMin: 2.9,
+    refPhMax: 3.6,
+    primaryAcid: 'Citric & ellagic acid',
+    description:
+      'Pressed aril juice combines deep anthocyanin pigments with notable citric acidity, often sitting right near the boundary between strongly and weakly acidic.',
+    colorHex: '#9F1239',
+    accentHex: '#FECDD3',
+    groupImage: STUDIO_IMAGES.fruitBerryTropical,
+    specimenKey: 'pomegranate',
+  },
+
+  // VEGETABLES (8)
+  {
+    id: 'tomato',
+    name: 'Tomato',
+    scientificName: 'Solanum lycopersicum',
+    category: 'Vegetable',
+    refPhMin: 4.1,
+    refPhMax: 4.6,
+    primaryAcid: 'Citric & malic acid',
+    description:
+      'Botanically a berry and culinarily a vegetable, tomato juice is notably more acidic than leafy or root vegetables and is a benchmark food-safety pH sample.',
+    colorHex: '#DC2626',
+    accentHex: '#FCA5A5',
+    groupImage: STUDIO_IMAGES.vegRedOrange,
+    specimenKey: 'tomato',
+  },
+  {
+    id: 'carrot',
+    name: 'Carrot',
+    scientificName: 'Daucus carota',
+    category: 'Vegetable',
+    refPhMin: 5.9,
+    refPhMax: 6.4,
+    primaryAcid: 'Malic & citric acid (low)',
+    description:
+      'A mild, low-acid root vegetable juice colored by beta-carotene. Fresh readings typically sit close to the slightly acidic band below neutral.',
+    colorHex: '#EA580C',
+    accentHex: '#FED7AA',
+    groupImage: STUDIO_IMAGES.vegRedOrange,
+    specimenKey: 'carrot',
+  },
+  {
+    id: 'cucumber',
+    name: 'Cucumber',
+    scientificName: 'Cucumis sativus',
+    category: 'Vegetable',
+    refPhMin: 5.1,
+    refPhMax: 5.8,
+    primaryAcid: 'Low organic acids',
+    description:
+      'Composed of roughly 95% water with minimal titratable acid. Freshly pressed cucumber juice shows a gentle, refreshing slightly-to-weakly acidic profile.',
+    colorHex: '#10B981',
+    accentHex: '#A7F3D0',
+    groupImage: STUDIO_IMAGES.vegGreenFresh,
+    specimenKey: 'cucumber',
+  },
+  {
+    id: 'beetroot',
+    name: 'Beetroot',
+    scientificName: 'Beta vulgaris',
+    category: 'Vegetable',
+    refPhMin: 5.3,
+    refPhMax: 6.6,
+    primaryAcid: 'Oxalic & citric acid (low)',
+    description:
+      'Rich in betalain pigments whose stability varies with pH. Raw extracted juice generally sits in the mildly acidic zone near pH 5.5–6.2.',
+    colorHex: '#881337',
+    accentHex: '#F9A8D4',
+    groupImage: STUDIO_IMAGES.vegRedOrange,
+    specimenKey: 'beetroot',
+  },
+  {
+    id: 'spinach',
+    name: 'Spinach',
+    scientificName: 'Spinacia oleracea',
+    category: 'Vegetable',
+    refPhMin: 5.5,
+    refPhMax: 6.8,
+    primaryAcid: 'Oxalic acid (buffered)',
+    description:
+      'A mineral-rich leafy green whose juice typically tests close to neutral. Soil minerals and dilution water pH can strongly influence raw readings.',
+    colorHex: '#15803D',
+    accentHex: '#86EFAC',
+    groupImage: STUDIO_IMAGES.vegGreenFresh,
+    specimenKey: 'spinach',
+  },
+  {
+    id: 'cabbage',
+    name: 'Cabbage',
+    scientificName: 'Brassica oleracea',
+    category: 'Vegetable',
+    refPhMin: 5.2,
+    refPhMax: 6.8,
+    primaryAcid: 'Malic & glucosinolate compounds',
+    description:
+      'Widely studied in school chemistry because red cabbage extract acts as a natural pH indicator. Fresh green cabbage juice itself is mildly acidic to near neutral.',
+    colorHex: '#65A30D',
+    accentHex: '#D9F99D',
+    groupImage: STUDIO_IMAGES.vegGreenFresh,
+    specimenKey: 'cabbage',
+  },
+  {
+    id: 'bitter-gourd',
+    name: 'Bitter Gourd',
+    scientificName: 'Momordica charantia',
+    category: 'Vegetable',
+    refPhMin: 5.4,
+    refPhMax: 6.3,
+    primaryAcid: 'Trace organic acids',
+    description:
+      'Known for bitter alkaloids and momordicin compounds rather than sourness. Demonstrates clearly that bitterness does not always correspond to alkalinity.',
+    colorHex: '#047857',
+    accentHex: '#6EE7B7',
+    groupImage: STUDIO_IMAGES.vegGreenFresh,
+    specimenKey: 'bitter-gourd',
+  },
+  {
+    id: 'pumpkin',
+    name: 'Pumpkin',
+    scientificName: 'Cucurbita pepo',
+    category: 'Vegetable',
+    refPhMin: 4.9,
+    refPhMax: 6.2,
+    primaryAcid: 'Malic & fumaric acid (low)',
+    description:
+      'Dense flesh produces a slightly viscous, mildly acidic juice with carotenoids and natural starches. Readings depend heavily on variety and water dilution.',
+    colorHex: '#D97706',
+    accentHex: '#FCD34D',
+    groupImage: STUDIO_IMAGES.vegGreenFresh,
+    specimenKey: 'pumpkin',
+  },
+];
+
+export const PREPARATION_METHODS = [
+  'Fresh-squeezed (unstrained)',
+  'Fresh-squeezed (strained)',
+  'Cold-pressed',
+  'Blended and strained',
+  'Diluted with distilled water',
+  'Commercial packaged juice',
+  'Other',
+];
+
+export function findReferenceByName(name: string): JuiceSampleRef | undefined {
+  const normalized = name.trim().toLowerCase();
+  return JUICE_LIBRARY.find((item) => item.name.toLowerCase() === normalized);
+}
+
+export function findReferenceById(id: string): JuiceSampleRef | undefined {
+  return JUICE_LIBRARY.find((item) => item.id === id);
+}
